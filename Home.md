@@ -31,5 +31,17 @@
         * connected pieces that move together, breakup as they take damage
         * take multiple hits per phase
         * never return fire
-    * 
-    * 
+* Power Ups
+    * Shield
+    * Invincibilities
+    * Homing Missiles
+    * Machine Gun
+    * Spread Fire
+    * Rear Fire
+    * "Flame Thrower"
+    * Extra Life
+* "Juice"
+    * Tween Score
+    * Enemy Damage Effect
+    * Enemy Death Effect
+    * Player Death Effect
